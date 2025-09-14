@@ -1,0 +1,7 @@
+langchain-google-genai
+langchain-core
+langchain-community
+requests
+python-dotenv
+ddgs
+google-generativeai
